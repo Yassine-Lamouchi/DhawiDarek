@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============ Sémantiques — MODE SOMBRE (jamais de noir pur) ============ -->
+    <color name="dd_bg_top">#12232E</color>
+    <color name="dd_bg_bottom">#0C171F</color>
+    <color name="dd_surface">#182B37</color>
+    <color name="dd_surface_high">#203846</color>
+    <color name="dd_outline">#31505F</color>
+    <color name="dd_text_primary">#ECF4F9</color>
+    <color name="dd_text_secondary">#A2BAC8</color>
+    <color name="dd_primary">#FFC24B</color>
+    <color name="dd_on_primary">#231A00</color>
+    <color name="dd_amber_soft">#33FFC24B</color>
+    <color name="dd_green_soft">#3335C28F</color>
+    <color name="dd_red_soft">#33F26D6D</color>
+    <color name="dd_blue_soft">#336FB3F7</color>
+    <color name="dd_shadow">#40000000</color>
+    <color name="dd_green">#35C28F</color>
+    <color name="dd_red">#F26D6D</color>
+    <color name="dd_blue">#6FB3F7</color>
+</resources>

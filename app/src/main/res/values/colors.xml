@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================= Identité DhawiDarek ================= -->
+    <!-- Ambre solaire : accent principal (énergie) -->
+    <color name="dd_amber">#FFC24B</color>
+    <color name="dd_amber_deep">#E0A400</color>
+    <color name="dd_on_amber">#231A00</color>
+
+    <!-- Vert autonomie -->
+    <color name="dd_green">#1E9E6E</color>
+    <color name="dd_on_green">#FFFFFF</color>
+
+    <!-- Rouge alerte -->
+    <color name="dd_red">#D64545</color>
+    <color name="dd_on_red">#FFFFFF</color>
+
+    <!-- Bleu info -->
+    <color name="dd_blue">#2F7DD1</color>
+    <color name="dd_on_blue">#FFFFFF</color>
+
+    <!-- ============ Sémantiques — MODE CLAIR (défaut Android) ============ -->
+    <color name="dd_bg_top">#F7FAFC</color>
+    <color name="dd_bg_bottom">#E8F0F5</color>
+    <color name="dd_surface">#FFFFFF</color>
+    <color name="dd_surface_high">#EEF4F8</color>
+    <color name="dd_outline">#CBDCE6</color>
+    <color name="dd_text_primary">#0F2430</color>
+    <color name="dd_text_secondary">#476274</color>
+    <color name="dd_primary">#B37F00</color>
+    <color name="dd_on_primary">#FFFFFF</color>
+    <color name="dd_amber_soft">#33FFC24B</color>
+    <color name="dd_green_soft">#331E9E6E</color>
+    <color name="dd_red_soft">#33D64545</color>
+    <color name="dd_blue_soft">#332F7DD1</color>
+    <color name="dd_shadow">#1A000000</color>
+</resources>
