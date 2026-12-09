@@ -1,0 +1,193 @@
+<resources>
+
+    <!-- ============ Application ============ -->
+    <string name="app_name">DhawiDarek</string>
+    <string name="app_tagline">Votre énergie, maîtrisée</string>
+
+    <!-- ============ Accueil ============ -->
+    <string name="home_hello">Bienvenue</string>
+    <string name="home_subtitle">Estimez combien de temps votre réserve d\'énergie va tenir pendant une coupure.</string>
+    <string name="sections_title">Accès rapide</string>
+    <string name="card_devices_title">Mes appareils</string>
+    <string name="card_devices_desc">Ajoutez vos appareils et leur consommation</string>
+    <string name="card_sources_title">Mes sources d\'énergie</string>
+    <string name="card_sources_desc">Batteries, panneaux, groupes électrogènes…</string>
+    <string name="card_scenario_title">Scénario de coupure</string>
+    <string name="card_scenario_desc">Durées de coupure et retours du courant</string>
+    <string name="card_results_title">Résultats</string>
+    <string name="card_results_desc">Autonomie estimée et réserve restante</string>
+    <string name="summary_title">Résumé rapide</string>
+    <string name="summary_empty">Ajoutez vos appareils et vos sources pour voir une estimation ici.</string>
+    <string name="summary_total_power">Puissance totale</string>
+    <string name="summary_reserve">Réserve disponible</string>
+    <string name="summary_autonomy">Autonomie estimée</string>
+    <string name="summary_open_results">Voir le détail</string>
+    <string name="disclaimer_title">Outil d\'estimation uniquement</string>
+    <string name="disclaimer_body">DhawiDarek ne prédit pas les coupures de courant et ne garantit pas la sécurité d\'une installation électrique.</string>
+    <string name="footer_credits">Yassine Lamouchi · Mohamed Khabou — LSI3 2.1 · 2026/2027</string>
+
+    <!-- ============ Réglages ============ -->
+    <string name="settings_title">Réglages</string>
+    <string name="settings_subtitle">Langue et apparence</string>
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_label">Langue</string>
+    <string name="settings_theme_label">Thème</string>
+    <string name="settings_theme_dark_switch">Mode sombre</string>
+    <string name="settings_theme_hint">Le mode sombre est actif par défaut.</string>
+    <string name="settings_lang_hint">Le français est la langue par défaut de l\'application.</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_light">Clair</string>
+    <string name="dialog_choose_language">Choisir la langue</string>
+    <string name="content_desc_toggle_theme">Basculer le thème clair / sombre</string>
+    <string name="content_desc_choose_language">Choisir la langue</string>
+    <string name="action_about">À propos</string>
+    <string name="dialog_about_title">À propos de DhawiDarek</string>
+    <string name="dialog_about_body">DhawiDarek aide les foyers tunisiens à estimer l\'autonomie de leur réserve d\'énergie pendant les coupures de courant.\n\nProjet académique réalisé par Yassine Lamouchi et Mohamed Khabou — LSI3 2.1, 2026/2027.\n\nAvertissement : l\'application fournit une estimation. Elle ne prédit pas les coupures et ne garantit pas la sécurité d\'une installation électrique.</string>
+
+    <!-- ============ Communs ============ -->
+    <string name="content_desc_back">Retour</string>
+    <string name="content_desc_settings">Réglages</string>
+    <string name="action_add">Ajouter</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_ok">OK</string>
+    <string name="dialog_delete_title">Supprimer cet élément ?</string>
+    <string name="dialog_delete_message">Cette action est définitive.</string>
+    <string name="toast_saved">Enregistré</string>
+    <string name="toast_deleted">Supprimé</string>
+    <string name="error_required">Ce champ est obligatoire.</string>
+    <string name="error_number">Saisissez un nombre valide.</string>
+    <string name="error_positive">La valeur doit être supérieure à zéro.</string>
+
+    <!-- ============ Unités ============ -->
+    <string name="unit_watts">%1$s W</string>
+    <string name="unit_wh">%1$s Wh</string>
+    <string name="unit_duration">%1$d h %2$02d min</string>
+    <string name="unit_duration_hours">%1$d h</string>
+    <string name="unit_duration_zero">0 min</string>
+    <string name="unit_percent">%1$s %%</string>
+    <string name="unit_liters">%1$s L</string>
+    <string name="day_label">Jour %1$d</string>
+
+    <!-- ============ Appareils ============ -->
+    <string name="devices_title">Mes appareils</string>
+    <string name="devices_subtitle">Ce que vous voulez alimenter</string>
+    <string name="devices_empty_title">Aucun appareil pour l\'instant</string>
+    <string name="devices_empty_body">Ajoutez les appareils de votre foyer : lampe, réfrigérateur, ventilateur, box internet…</string>
+    <string name="add_device">Ajouter un appareil</string>
+    <string name="edit_device">Modifier l\'appareil</string>
+    <string name="device_name">Nom de l\'appareil</string>
+    <string name="device_name_hint">Ex. : Lampe du salon</string>
+    <string name="device_power">Puissance (W)</string>
+    <string name="device_power_hint">Ex. : 60</string>
+    <string name="device_quantity">Quantité</string>
+    <string name="device_hours">Utilisation par jour (h)</string>
+    <string name="device_critical">Appareil critique</string>
+    <string name="device_critical_hint">Alimenté en priorité pendant les coupures</string>
+    <string name="device_icon">Icône</string>
+    <string name="device_power_total">Puissance totale</string>
+    <string name="badge_critical">CRITIQUE</string>
+    <string name="badge_standard">STANDARD</string>
+    <string name="content_desc_edit_device">Modifier l\'appareil</string>
+    <string name="content_desc_delete_device">Supprimer l\'appareil</string>
+    <string name="devices_hint_quote">« Marquez comme critiques les appareils indispensables pendant une coupure : réfrigérateur, lampes, box internet, téléphone. »</string>
+
+    <!-- ============ Sources ============ -->
+    <string name="sources_title">Mes sources d\'énergie</string>
+    <string name="sources_subtitle">Ce qui fournit l\'énergie de secours</string>
+    <string name="sources_empty_title">Aucune source d\'énergie</string>
+    <string name="sources_empty_body">Ajoutez une batterie, une powerbank, un groupe électrogène ou un panneau solaire.</string>
+    <string name="add_source">Ajouter une source</string>
+    <string name="edit_source">Modifier la source</string>
+    <string name="source_name">Nom de la source</string>
+    <string name="source_name_hint">Ex. : Onduleur du salon</string>
+    <string name="source_type">Type de source</string>
+    <string name="type_battery">Batterie / onduleur</string>
+    <string name="type_powerbank">Powerbank</string>
+    <string name="type_generator">Groupe électrogène</string>
+    <string name="type_solar">Panneau solaire</string>
+    <string name="type_other">Autre source</string>
+    <string name="source_capacity">Capacité (Wh)</string>
+    <string name="source_capacity_hint">Ex. : 1200</string>
+    <string name="source_efficiency">Rendement (%)</string>
+    <string name="source_efficiency_hint">Pertes de conversion : 80 à 90 % en général</string>
+    <string name="source_fuel">Carburant disponible (L)</string>
+    <string name="source_fuel_rate">Consommation horaire (L/h)</string>
+    <string name="source_rated_watts">Puissance nominale (W)</string>
+    <string name="source_solar_daily">Production quotidienne (Wh)</string>
+    <string name="source_enabled">Source activée</string>
+    <string name="source_usable_energy">Énergie utilisable</string>
+    <string name="source_savings">Rendement appliqué à l\'énergie réellement disponible</string>
+    <string name="content_desc_delete_source">Supprimer la source</string>
+    <string name="content_desc_edit_source">Modifier la source</string>
+    <string name="sources_hint_quote">« Une batterie de 100 Ah en 12 V équivaut à environ 1200 Wh. Le rendement tient compte des pertes de l\'onduleur. »</string>
+    <string name="source_chip_off">Désactivée</string>
+    <string name="source_chip_on">Activée</string>
+
+    <!-- ============ Scénario ============ -->
+    <string name="scenario_title">Scénario de coupure</string>
+    <string name="scenario_subtitle">Vos habitudes et vos hypothèses</string>
+    <string name="scenario_outages_per_day">Coupures par jour</string>
+    <string name="scenario_avg_hours">Durée moyenne d\'une coupure (h)</string>
+    <string name="scenario_days">Jours à simuler</string>
+    <string name="scenario_daily_outage">Coupure totale par jour</string>
+    <string name="scenario_daily_grid">Temps avec courant par jour</string>
+    <string name="scenario_save">Enregistrer le scénario</string>
+    <string name="scenario_explain_title">Comment ça marche ?</string>
+    <string name="scenario_explain_body">Pendant une coupure, seuls les appareils critiques consomment de l\'énergie. Entre deux coupures, le courant revient et les panneaux solaires peuvent recharger la réserve.</string>
+    <string name="scenario_toast_saved">Scénario enregistré</string>
+    <string name="scenario_preview">Scénario actuel : %1$d coupure(s) de %2$s par jour, sur %3$d jours.</string>
+
+    <!-- ============ Résultats ============ -->
+    <string name="results_title">Résultats</string>
+    <string name="results_subtitle">Estimation d\'autonomie</string>
+    <string name="results_empty_title">Pas encore d\'estimation</string>
+    <string name="results_empty_body">Ajoutez au moins un appareil critique et une source d\'énergie, puis revenez ici.</string>
+    <string name="results_status_good">Réserve suffisante</string>
+    <string name="results_status_warning">Réserve limite</string>
+    <string name="results_status_critical">Réserve insuffisante</string>
+    <string name="results_status_good_desc">Votre réserve couvre tout le scénario simulé.</string>
+    <string name="results_status_warning_desc">Votre réserve couvre le début du scénario, mais s\'épuise avant la fin.</string>
+    <string name="results_status_critical_desc">Votre réserve ne couvre pas une journée complète de coupures.</string>
+    <string name="res_autonomy">Autonomie théorique</string>
+    <string name="res_autonomy_hint">Tous appareils allumés et réserve pleine</string>
+    <string name="res_usable">Énergie utilisable</string>
+    <string name="res_usable_hint">Rendements appliqués</string>
+    <string name="res_days">Jours couverts</string>
+    <string name="res_days_hint">Sur %1$d jours simulés</string>
+    <string name="res_total_power">Puissance totale</string>
+    <string name="res_outage_power">Pendant une coupure</string>
+    <string name="res_daily_need">Besoin quotidien</string>
+    <string name="res_daily_input">Recharge quotidienne</string>
+    <string name="res_first_day">Fin du premier jour</string>
+    <string name="res_min_reserve">Réserve minimale</string>
+    <string name="res_timeline">Évolution de la réserve</string>
+    <string name="res_timeline_hint">Réserve restante à la fin de chaque jour simulé</string>
+    <string name="res_notes">Conseils</string>
+    <string name="res_formula_title">Formule utilisée</string>
+    <string name="res_formula_body">Autonomie = (capacité × rendement) ÷ puissance appelée.\nRéserve restante = réserve − énergie consommée pendant les coupures (+ recharge solaire).</string>
+    <string name="res_critical_device">Premier appareil critique menacé : %1$s</string>
+    <string name="res_disclaimer">Rappel : DhawiDarek est un outil d\'estimation. Il ne prédit pas les coupures et ne garantit pas la sécurité d\'une installation électrique.</string>
+    <string name="note_no_source">NOTE_NO_SOURCE</string>
+    <string name="note_no_critical">NOTE_NO_CRITICAL</string>
+    <string name="note_not_enough">NOTE_NOT_ENOUGH</string>
+    <string name="note_short_autonomy">NOTE_SHORT_AUTONOMY</string>
+    <string name="note_solar_help">NOTE_SOLAR_HELP</string>
+    <string name="note_no_source_text">Ajoutez au moins une source d\'énergie activée pour estimation.</string>
+    <string name="note_no_critical_text">Marquez au moins un appareil comme « critique » : ce seront les seuls alimentés pendant la coupure.</string>
+    <string name="note_not_enough_text">La réserve s\'épuise avant la fin du scénario : ajoutez une source ou réduisez la durée simulée.</string>
+    <string name="note_short_autonomy_text">L\'autonomie théorique est inférieure à une journée de coupure.</string>
+    <string name="note_solar_help_text">Les panneaux solaires rechargent la réserve pendant les retours du courant.</string>
+    <string name="results_go_scenario">Modifier le scénario</string>
+    <string name="results_go_devices">Modifier mes appareils</string>
+
+    <string name="res_days_value">%1$d / %2$d jours</string>
+</resources>
