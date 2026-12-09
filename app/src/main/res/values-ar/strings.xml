@@ -1,0 +1,193 @@
+<resources>
+
+    <!-- ============ التطبيق ============ -->
+    <string name="app_name">DhawiDarek</string>
+    <string name="app_tagline">طاقتك تحت السيطرة</string>
+
+    <!-- ============ الشاشة الرئيسية ============ -->
+    <string name="home_hello">مرحبًا</string>
+    <string name="home_subtitle">قدّر كم من الوقت ستستمر احتياطيك من الطاقة خلال انقطاع التيار.</string>
+    <string name="sections_title">وصول سريع</string>
+    <string name="card_devices_title">أجهزتي</string>
+    <string name="card_devices_desc">أضف أجهزتك واستهلاكها</string>
+    <string name="card_sources_title">مصادر الطاقة</string>
+    <string name="card_sources_desc">بطاريات، ألواح شمسية، مولدات…</string>
+    <string name="card_scenario_title">سيناريو الانقطاع</string>
+    <string name="card_scenario_desc">مدد الانقطاع وعودة التيار</string>
+    <string name="card_results_title">النتائج</string>
+    <string name="card_results_desc">المدة المتوقعة والاحتياطي المتبقي</string>
+    <string name="summary_title">ملخص سريع</string>
+    <string name="summary_empty">أضف أجهزتك ومصادرك لعرض تقدير هنا.</string>
+    <string name="summary_total_power">القدرة الإجمالية</string>
+    <string name="summary_reserve">الاحتياطي المتاح</string>
+    <string name="summary_autonomy">المدة المتوقعة</string>
+    <string name="summary_open_results">عرض التفاصيل</string>
+    <string name="disclaimer_title">أداة تقدير فقط</string>
+    <string name="disclaimer_body">لا يتوقع DhawiDarek انقطاعات التيار ولا يضمن سلامة التركيبات الكهربائية.</string>
+    <string name="footer_credits">ياسين لموشي · محمد خبو — LSI3 2.1 · 2026/2027</string>
+
+    <!-- ============ الإعدادات ============ -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">اللغة والمظهر</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_label">اللغة</string>
+    <string name="settings_theme_label">المظهر</string>
+    <string name="settings_theme_dark_switch">الوضع الداكن</string>
+    <string name="settings_theme_hint">الوضع الداكن مفعّل افتراضيًا.</string>
+    <string name="settings_lang_hint">الفرنسية هي اللغة الافتراضية للتطبيق.</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_version">الإصدار %1$s</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="dialog_choose_language">اختر اللغة</string>
+    <string name="content_desc_toggle_theme">تبديل المظهر الفاتح / الداكن</string>
+    <string name="content_desc_choose_language">اختر اللغة</string>
+    <string name="action_about">حول التطبيق</string>
+    <string name="dialog_about_title">حول DhawiDarek</string>
+    <string name="dialog_about_body">يساعد DhawiDarek العائلات التونسية على تقدير مدة احتياطي الطاقة لديها خلال انقطاعات التيار.\n\nمشروع أكاديمي من إنجاز ياسين لموشي ومحمد خبو — LSI3 2.1، 2026/2027.\n\nتنبيه: التطبيق يقدم تقديرًا فقط ولا يتوقع الانقطاعات ولا يضمن سلامة التركيبات الكهربائية.</string>
+
+    <!-- ============ عناصر مشتركة ============ -->
+    <string name="content_desc_back">رجوع</string>
+    <string name="content_desc_settings">الإعدادات</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_ok">حسنًا</string>
+    <string name="dialog_delete_title">هل تريد الحذف؟</string>
+    <string name="dialog_delete_message">هذا الإجراء نهائي.</string>
+    <string name="toast_saved">تم الحفظ</string>
+    <string name="toast_deleted">تم الحذف</string>
+    <string name="error_required">هذا الحقل مطلوب.</string>
+    <string name="error_number">أدخل رقمًا صالحًا.</string>
+    <string name="error_positive">يجب أن تكون القيمة أكبر من صفر.</string>
+
+    <!-- ============ الوحدات ============ -->
+    <string name="unit_watts">%1$s واط</string>
+    <string name="unit_wh">%1$s واطساعة</string>
+    <string name="unit_duration">%1$d س %2$02d د</string>
+    <string name="unit_duration_hours">%1$d س</string>
+    <string name="unit_duration_zero">0 د</string>
+    <string name="unit_percent">%1$s %%</string>
+    <string name="unit_liters">%1$s لتر</string>
+    <string name="day_label">اليوم %1$d</string>
+
+    <!-- ============ الأجهزة ============ -->
+    <string name="devices_title">أجهزتي</string>
+    <string name="devices_subtitle">ما تريد تشغيله</string>
+    <string name="devices_empty_title">لا توجد أجهزة بعد</string>
+    <string name="devices_empty_body">أضف أجهزة منزلك: مصباح، ثلاجة، مروحة، راوتر…</string>
+    <string name="add_device">إضافة جهاز</string>
+    <string name="edit_device">تعديل الجهاز</string>
+    <string name="device_name">اسم الجهاز</string>
+    <string name="device_name_hint">مثال: مصباح الصالون</string>
+    <string name="device_power">القدرة (واط)</string>
+    <string name="device_power_hint">مثال: 60</string>
+    <string name="device_quantity">الكمية</string>
+    <string name="device_hours">الاستخدام اليومي (س)</string>
+    <string name="device_critical">جهاز حيوي</string>
+    <string name="device_critical_hint">يُغذى أولًا خلال الانقطاعات</string>
+    <string name="device_icon">الأيقونة</string>
+    <string name="device_power_total">القدرة الإجمالية</string>
+    <string name="badge_critical">حيوي</string>
+    <string name="badge_standard">عادي</string>
+    <string name="content_desc_edit_device">تعديل الجهاز</string>
+    <string name="content_desc_delete_device">حذف الجهاز</string>
+    <string name="devices_hint_quote">«ضع علامة حيوي على الأجهزة التي لا يمكن الاستغناء عنها خلال الانقطاع: الثلاجة، المصابيح، الراوتر، الهاتف.»</string>
+
+    <!-- ============ مصادر الطاقة ============ -->
+    <string name="sources_title">مصادر الطاقة</string>
+    <string name="sources_subtitle">ما يوفر الطاقة الاحتياطية</string>
+    <string name="sources_empty_title">لا يوجد مصدر طاقة</string>
+    <string name="sources_empty_body">أضف بطارية أو باور بانك أو مولدًا أو لوحًا شمسيًا.</string>
+    <string name="add_source">إضافة مصدر</string>
+    <string name="edit_source">تعديل المصدر</string>
+    <string name="source_name">اسم المصدر</string>
+    <string name="source_name_hint">مثال: إنفرتر الصالون</string>
+    <string name="source_type">نوع المصدر</string>
+    <string name="type_battery">بطارية / إنفرتر</string>
+    <string name="type_powerbank">باور بانك</string>
+    <string name="type_generator">مولد كهربائي</string>
+    <string name="type_solar">لوح شمسي</string>
+    <string name="type_other">مصدر آخر</string>
+    <string name="source_capacity">السعة (واطساعة)</string>
+    <string name="source_capacity_hint">مثال: 1200</string>
+    <string name="source_efficiency">المردودية (%)</string>
+    <string name="source_efficiency_hint">خسائر التحويل: 80 إلى 90 % عادة</string>
+    <string name="source_fuel">الوقود المتاح (لتر)</string>
+    <string name="source_fuel_rate">الاستهلاك في الساعة (لتر/س)</string>
+    <string name="source_rated_watts">القدرة الاسمية (واط)</string>
+    <string name="source_solar_daily">الإنتاج اليومي (واطساعة)</string>
+    <string name="source_enabled">المصدر مفعّل</string>
+    <string name="source_usable_energy">الطاقة القابلة للاستخدام</string>
+    <string name="source_savings">تُطبق المردودية على الطاقة المتاحة فعليًا</string>
+    <string name="content_desc_delete_source">حذف المصدر</string>
+    <string name="content_desc_edit_source">تعديل المصدر</string>
+    <string name="sources_hint_quote">«بطارية 100 أمبير في 12 فولت تعادل حوالي 1200 واطساعة. المردودية تأخذ في الحسبان خسائر الإنفرتر.»</string>
+    <string name="source_chip_off">معطّل</string>
+    <string name="source_chip_on">مفعّل</string>
+
+    <!-- ============ سيناريو الانقطاع ============ -->
+    <string name="scenario_title">سيناريو الانقطاع</string>
+    <string name="scenario_subtitle">عاداتك وافتراضاتك</string>
+    <string name="scenario_outages_per_day">عدد الانقطاعات يوميًا</string>
+    <string name="scenario_avg_hours">متوسط مدة الانقطاع (س)</string>
+    <string name="scenario_days">أيام المحاكاة</string>
+    <string name="scenario_daily_outage">مجموع الانقطاع اليومي</string>
+    <string name="scenario_daily_grid">وقت وجود التيار يوميًا</string>
+    <string name="scenario_save">حفظ السيناريو</string>
+    <string name="scenario_explain_title">كيف يعمل؟</string>
+    <string name="scenario_explain_body">خلال الانقطاع، تستهلك الأجهزة الحيوية فقط الطاقة. بين انقطاع وآخر يعود التيار ويمكن للألواح الشمسية إعادة شحن الاحتياطي.</string>
+    <string name="scenario_toast_saved">تم حفظ السيناريو</string>
+    <string name="scenario_preview">السيناريو الحالي: %1$d انقطاع بمدة %2$s يوميًا، على %3$d أيام.</string>
+
+    <!-- ============ النتائج ============ -->
+    <string name="results_title">النتائج</string>
+    <string name="results_subtitle">تقدير المدة</string>
+    <string name="results_empty_title">لا يوجد تقدير بعد</string>
+    <string name="results_empty_body">أضف جهازًا حيويًا واحدًا ومصدر طاقة واحدًا على الأقل، ثم عد إلى هنا.</string>
+    <string name="results_status_good">الاحتياطي كافٍ</string>
+    <string name="results_status_warning">الاحتياطي محدود</string>
+    <string name="results_status_critical">الاحتياطي غير كافٍ</string>
+    <string name="results_status_good_desc">يغطي احتياطيك كامل السيناريو المحاكى.</string>
+    <string name="results_status_warning_desc">يغطي احتياطيك بداية السيناريو لكنه ينفد قبل النهاية.</string>
+    <string name="results_status_critical_desc">لا يغطي احتياطيك يومًا كاملًا من الانقطاعات.</string>
+    <string name="res_autonomy">المدة النظرية</string>
+    <string name="res_autonomy_hint">كل الأجهزة مشغلة والاحتياطي ممتلئ</string>
+    <string name="res_usable">الطاقة القابلة للاستخدام</string>
+    <string name="res_usable_hint">بعد تطبيق المردودية</string>
+    <string name="res_days">الأيام المغطاة</string>
+    <string name="res_days_hint">من أصل %1$d أيام محاكاة</string>
+    <string name="res_total_power">القدرة الإجمالية</string>
+    <string name="res_outage_power">خلال الانقطاع</string>
+    <string name="res_daily_need">الحاجة اليومية</string>
+    <string name="res_daily_input">إعادة الشحن اليومية</string>
+    <string name="res_first_day">نهاية اليوم الأول</string>
+    <string name="res_min_reserve">أدنى احتياطي</string>
+    <string name="res_timeline">تطور الاحتياطي</string>
+    <string name="res_timeline_hint">الاحتياطي المتبقي في نهاية كل يوم محاكى</string>
+    <string name="res_notes">نصائح</string>
+    <string name="res_formula_title">المعادلة المستخدمة</string>
+    <string name="res_formula_body">المدة = (السعة × المردودية) ÷ القدرة المطلوبة.\nالاحتياطي المتبقي = الاحتياطي − الطاقة المستهلكة خلال الانقطاعات (+ الشحن الشمسي).</string>
+    <string name="res_critical_device">أول جهاز حيوي مهدد: %1$s</string>
+    <string name="res_disclaimer">تذكير: DhawiDarek أداة تقدير. لا يتوقع الانقطاعات ولا يضمن سلامة التركيبات الكهربائية.</string>
+    <string name="note_no_source">NOTE_NO_SOURCE</string>
+    <string name="note_no_critical">NOTE_NO_CRITICAL</string>
+    <string name="note_not_enough">NOTE_NOT_ENOUGH</string>
+    <string name="note_short_autonomy">NOTE_SHORT_AUTONOMY</string>
+    <string name="note_solar_help">NOTE_SOLAR_HELP</string>
+    <string name="note_no_source_text">أضف مصدر طاقة مفعّلًا واحدًا على الأقل للحصول على تقدير.</string>
+    <string name="note_no_critical_text">حدد جهازًا واحدًا على الأقل كـ«حيوي»: هذه هي الأجهزة الوحيدة التي تُغذى خلال الانقطاع.</string>
+    <string name="note_not_enough_text">ينفد الاحتياطي قبل نهاية السيناريو: أضف مصدرًا أو قلل مدة المحاكاة.</string>
+    <string name="note_short_autonomy_text">المدة النظرية أقل من يوم انقطاع واحد.</string>
+    <string name="note_solar_help_text">تعيد الألواح الشمسية شحن الاحتياطي أثناء عودة التيار.</string>
+    <string name="results_go_scenario">تعديل السيناريو</string>
+    <string name="results_go_devices">تعديل أجهزتي</string>
+
+    <string name="res_days_value">%1$d / %2$d يومًا</string>
+</resources>
