@@ -1,0 +1,193 @@
+<resources>
+
+    <!-- ============ App ============ -->
+    <string name="app_name">DhawiDarek</string>
+    <string name="app_tagline">Your power, masterfully managed</string>
+
+    <!-- ============ Home ============ -->
+    <string name="home_hello">Welcome</string>
+    <string name="home_subtitle">Estimate how long your energy reserve will last during an outage.</string>
+    <string name="sections_title">Quick access</string>
+    <string name="card_devices_title">My devices</string>
+    <string name="card_devices_desc">Add your devices and their consumption</string>
+    <string name="card_sources_title">My power sources</string>
+    <string name="card_sources_desc">Batteries, solar panels, generators…</string>
+    <string name="card_scenario_title">Outage scenario</string>
+    <string name="card_scenario_desc">Outage durations and power-return intervals</string>
+    <string name="card_results_title">Results</string>
+    <string name="card_results_desc">Estimated runtime and remaining reserve</string>
+    <string name="summary_title">Quick summary</string>
+    <string name="summary_empty">Add your devices and sources to see an estimate here.</string>
+    <string name="summary_total_power">Total power</string>
+    <string name="summary_reserve">Available reserve</string>
+    <string name="summary_autonomy">Estimated runtime</string>
+    <string name="summary_open_results">View details</string>
+    <string name="disclaimer_title">Estimation tool only</string>
+    <string name="disclaimer_body">DhawiDarek does not predict power outages and does not guarantee the safety of an electrical installation.</string>
+    <string name="footer_credits">Yassine Lamouchi · Mohamed Khabou — LSI3 2.1 · 2026/2027</string>
+
+    <!-- ============ Settings ============ -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Language and appearance</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_label">Language</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_dark_switch">Dark mode</string>
+    <string name="settings_theme_hint">Dark mode is enabled by default.</string>
+    <string name="settings_lang_hint">French is the default language of the application.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="dialog_choose_language">Choose language</string>
+    <string name="content_desc_toggle_theme">Toggle light / dark theme</string>
+    <string name="content_desc_choose_language">Choose language</string>
+    <string name="action_about">About</string>
+    <string name="dialog_about_title">About DhawiDarek</string>
+    <string name="dialog_about_body">DhawiDarek helps Tunisian households estimate how long their energy reserve will last during power outages.\n\nAcademic project by Yassine Lamouchi and Mohamed Khabou — LSI3 2.1, 2026/2027.\n\nDisclaimer: the app provides an estimate. It does not predict outages and does not guarantee the safety of an electrical installation.</string>
+
+    <!-- ============ Common ============ -->
+    <string name="content_desc_back">Back</string>
+    <string name="content_desc_settings">Settings</string>
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_ok">OK</string>
+    <string name="dialog_delete_title">Delete this item?</string>
+    <string name="dialog_delete_message">This action is permanent.</string>
+    <string name="toast_saved">Saved</string>
+    <string name="toast_deleted">Deleted</string>
+    <string name="error_required">This field is required.</string>
+    <string name="error_number">Enter a valid number.</string>
+    <string name="error_positive">The value must be greater than zero.</string>
+
+    <!-- ============ Units ============ -->
+    <string name="unit_watts">%1$s W</string>
+    <string name="unit_wh">%1$s Wh</string>
+    <string name="unit_duration">%1$d h %2$02d min</string>
+    <string name="unit_duration_hours">%1$d h</string>
+    <string name="unit_duration_zero">0 min</string>
+    <string name="unit_percent">%1$s %%</string>
+    <string name="unit_liters">%1$s L</string>
+    <string name="day_label">Day %1$d</string>
+
+    <!-- ============ Devices ============ -->
+    <string name="devices_title">My devices</string>
+    <string name="devices_subtitle">What you need to power</string>
+    <string name="devices_empty_title">No devices yet</string>
+    <string name="devices_empty_body">Add your household devices: lamp, fridge, fan, internet router…</string>
+    <string name="add_device">Add a device</string>
+    <string name="edit_device">Edit device</string>
+    <string name="device_name">Device name</string>
+    <string name="device_name_hint">E.g. Living room lamp</string>
+    <string name="device_power">Power (W)</string>
+    <string name="device_power_hint">E.g. 60</string>
+    <string name="device_quantity">Quantity</string>
+    <string name="device_hours">Daily use (h)</string>
+    <string name="device_critical">Critical device</string>
+    <string name="device_critical_hint">Powered first during outages</string>
+    <string name="device_icon">Icon</string>
+    <string name="device_power_total">Total power</string>
+    <string name="badge_critical">CRITICAL</string>
+    <string name="badge_standard">STANDARD</string>
+    <string name="content_desc_edit_device">Edit device</string>
+    <string name="content_desc_delete_device">Delete device</string>
+    <string name="devices_hint_quote">“Mark as critical the devices you cannot live without during an outage: fridge, lamps, router, phone.”</string>
+
+    <!-- ============ Sources ============ -->
+    <string name="sources_title">My power sources</string>
+    <string name="sources_subtitle">What provides backup energy</string>
+    <string name="sources_empty_title">No power source</string>
+    <string name="sources_empty_body">Add a battery, a power bank, a generator or a solar panel.</string>
+    <string name="add_source">Add a source</string>
+    <string name="edit_source">Edit source</string>
+    <string name="source_name">Source name</string>
+    <string name="source_name_hint">E.g. Living room UPS</string>
+    <string name="source_type">Source type</string>
+    <string name="type_battery">Battery / UPS</string>
+    <string name="type_powerbank">Power bank</string>
+    <string name="type_generator">Generator</string>
+    <string name="type_solar">Solar panel</string>
+    <string name="type_other">Other source</string>
+    <string name="source_capacity">Capacity (Wh)</string>
+    <string name="source_capacity_hint">E.g. 1200</string>
+    <string name="source_efficiency">Efficiency (%)</string>
+    <string name="source_efficiency_hint">Conversion losses: 80–90% typically</string>
+    <string name="source_fuel">Available fuel (L)</string>
+    <string name="source_fuel_rate">Hourly consumption (L/h)</string>
+    <string name="source_rated_watts">Rated power (W)</string>
+    <string name="source_solar_daily">Daily production (Wh)</string>
+    <string name="source_enabled">Source enabled</string>
+    <string name="source_usable_energy">Usable energy</string>
+    <string name="source_savings">Efficiency applied to the actually usable energy</string>
+    <string name="content_desc_delete_source">Delete source</string>
+    <string name="content_desc_edit_source">Edit source</string>
+    <string name="sources_hint_quote">“A 100 Ah, 12 V battery equals about 1200 Wh. Efficiency accounts for inverter losses.”</string>
+    <string name="source_chip_off">Disabled</string>
+    <string name="source_chip_on">Enabled</string>
+
+    <!-- ============ Scenario ============ -->
+    <string name="scenario_title">Outage scenario</string>
+    <string name="scenario_subtitle">Your habits and assumptions</string>
+    <string name="scenario_outages_per_day">Outages per day</string>
+    <string name="scenario_avg_hours">Average outage length (h)</string>
+    <string name="scenario_days">Days to simulate</string>
+    <string name="scenario_daily_outage">Total outage per day</string>
+    <string name="scenario_daily_grid">Time with power per day</string>
+    <string name="scenario_save">Save scenario</string>
+    <string name="scenario_explain_title">How does it work?</string>
+    <string name="scenario_explain_body">During an outage, only critical devices consume energy. Between two outages, power returns and solar panels can recharge the reserve.</string>
+    <string name="scenario_toast_saved">Scenario saved</string>
+    <string name="scenario_preview">Current scenario: %1$d outage(s) of %2$s per day, over %3$d days.</string>
+
+    <!-- ============ Results ============ -->
+    <string name="results_title">Results</string>
+    <string name="results_subtitle">Runtime estimate</string>
+    <string name="results_empty_title">No estimate yet</string>
+    <string name="results_empty_body">Add at least one critical device and one power source, then come back here.</string>
+    <string name="results_status_good">Reserve is sufficient</string>
+    <string name="results_status_warning">Tight reserve</string>
+    <string name="results_status_critical">Insufficient reserve</string>
+    <string name="results_status_good_desc">Your reserve covers the whole simulated scenario.</string>
+    <string name="results_status_warning_desc">Your reserve covers the beginning of the scenario, but runs out before the end.</string>
+    <string name="results_status_critical_desc">Your reserve does not cover a full day of outages.</string>
+    <string name="res_autonomy">Theoretical runtime</string>
+    <string name="res_autonomy_hint">All devices on and full reserve</string>
+    <string name="res_usable">Usable energy</string>
+    <string name="res_usable_hint">Efficiencies applied</string>
+    <string name="res_days">Days covered</string>
+    <string name="res_days_hint">Out of %1$d simulated days</string>
+    <string name="res_total_power">Total power</string>
+    <string name="res_outage_power">During an outage</string>
+    <string name="res_daily_need">Daily need</string>
+    <string name="res_daily_input">Daily recharge</string>
+    <string name="res_first_day">End of first day</string>
+    <string name="res_min_reserve">Minimum reserve</string>
+    <string name="res_timeline">Reserve over time</string>
+    <string name="res_timeline_hint">Remaining reserve at the end of each simulated day</string>
+    <string name="res_notes">Advice</string>
+    <string name="res_formula_title">Formula used</string>
+    <string name="res_formula_body">Runtime = (capacity × efficiency) ÷ power drawn.\nRemaining reserve = reserve − energy used during outages (+ solar recharge).</string>
+    <string name="res_critical_device">First critical device at risk: %1$s</string>
+    <string name="res_disclaimer">Reminder: DhawiDarek is an estimation tool. It does not predict outages and does not guarantee the safety of an electrical installation.</string>
+    <string name="note_no_source">NOTE_NO_SOURCE</string>
+    <string name="note_no_critical">NOTE_NO_CRITICAL</string>
+    <string name="note_not_enough">NOTE_NOT_ENOUGH</string>
+    <string name="note_short_autonomy">NOTE_SHORT_AUTONOMY</string>
+    <string name="note_solar_help">NOTE_SOLAR_HELP</string>
+    <string name="note_no_source_text">Add at least one enabled power source to get an estimate.</string>
+    <string name="note_no_critical_text">Mark at least one device as “critical”: these are the only ones powered during an outage.</string>
+    <string name="note_not_enough_text">The reserve runs out before the scenario ends: add a source or reduce the simulated duration.</string>
+    <string name="note_short_autonomy_text">The theoretical runtime is shorter than one day of outages.</string>
+    <string name="note_solar_help_text">Solar panels recharge the reserve while power is back.</string>
+    <string name="results_go_scenario">Change the scenario</string>
+    <string name="results_go_devices">Change my devices</string>
+
+    <string name="res_days_value">%1$d / %2$d days</string>
+</resources>
